@@ -1,0 +1,2 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: $font-base; background: $color-bg; color: $color-text; min-height: 100vh; display: flex; flex-direction: column; }

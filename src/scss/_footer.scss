@@ -1,0 +1,10 @@
+footer {
+  height: $footer-height;
+  background: #343a40;
+  color: $color-muted;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  margin-top: auto;
+}

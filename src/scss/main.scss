@@ -1,0 +1,9 @@
+@use 'variables' as *;
+@use 'reset';
+@use 'header';
+@use 'footer';
+
+.page-content {
+  flex: 1;
+  padding: 2rem;
+}
